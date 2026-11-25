@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monster Tester | Game QA</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #101318;
+    color: #e9edf2;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    padding: 22px 9%;
+    border-bottom: 1px solid #292e38;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #101318;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #8df5a5;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #b8c0cb;
+    margin-left: 22px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: #8df5a5;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.hero {
+    min-height: 470px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background:
+        radial-gradient(ellipse at 80% 40%, #1c3528 0%, transparent 45%),
+        #101318;
+    border-bottom: 1px solid #292e38;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 72px);
+    line-height: 1.08;
+    margin: 10px 0;
+}
+
+.green {
+    color: #8df5a5;
+}
+
+.tagline {
+    color: #8df5a5;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero p {
+    color: #aab3bf;
+    max-width: 520px;
+}
+
+.coming {
+    display: inline-block;
+    color: #8df5a5;
+    border: 1px solid #8df5a5;
+    padding: 8px 16px;
+    border-radius: 5px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    width: fit-content;
+    margin-top: 20px;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 28px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #1b2028;
+    border: 1px solid #303844;
+    padding: 23px;
+    border-radius: 9px;
+    transition: 0.25s;
+}
+
+.card:hover {
+    border-color: #8df5a5;
+    transform: translateY(-4px);
+}
+
+.card h3 {
+    color: #8df5a5;
+    font-size: 17px;
+}
+
+.card p {
+    color: #aab3bf;
+    font-size: 14px;
+}
+
+.about-intro {
+    color: #aab3bf;
+    max-width: 750px;
+    margin-bottom: 25px;
+}
+
+#about {
+    background: #131820;
+    border-bottom: 1px solid #292e38;
+    border-top: 1px solid #292e38;
+}
+
+#services {
+    background: #101318;
+}
+
+#process {
+    background: #131820;
+    border-top: 1px solid #292e38;
+    border-bottom: 1px solid #292e38;
+}
+
+#contact {
+    text-align: center;
+}
+
+#contact p {
+    color: #aab3bf;
+}
+
+.email {
+    color: #8df5a5 !important;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background: #8df5a5;
+    color: #101318;
+    padding: 12px 24px;
+    margin-top: 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #b5ffc4;
+    transform: translateY(-2px);
+}
+
+footer {
+    border-top: 1px solid #292e38;
+    padding: 35px 20px;
+    text-align: center;
+    color: #8993a0;
+    font-size: 13px;
+    background: #101318;
+}
+
+footer span {
+    color: #8df5a5;
+}
+
+footer .coming {
+    margin-top: 22px;
+}
+
+@media(max-width: 650px) {
+    header {
+        padding: 18px 5%;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MONSTER TESTER</div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="tagline">INDEPENDENT GAME QUALITY ASSURANCE</div>
+
+    <h1>
+        Find the bugs<br>
+        <span class="green">before players do.</span>
+    </h1>
+
+    <p>
+        Independent manual game testing for indie developers
+        and small studios.
+    </p>
+
+    <div class="coming">COMING SOON</div>
+</section>
+
+<section id="about">
+    <h2>So, Who Are We?</h2>
+
+    <p class="about-intro">
+        Got a game idea? Make it happen. There's never been a better
+        time to get into game development. With so many tools and
+        communities out there, even a small team can create something awesome.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>THE MISSION</h3>
+            <p>
+                We're Monster Tester. We hunt down bugs, glitches and
+                those weird little problems that can ruin a player's
+                experience. We want to help developers make better games
+                and keep creating what they love.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>THE PROBLEM</h3>
+            <p>
+                We get it. Making games can get expensive, and hiring a
+                QA tester isn't always easy on the wallet, especially
+                for solo developers and small indie teams.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>OUR APPROACH</h3>
+            <p>
+                We're aiming to keep our prices affordable. Great games
+                shouldn't need a massive budget to get properly tested.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>OUR HUNTING GROUNDS</h3>
+            <p>
+                Our main focus is mobile games and smaller PC games
+                that can run on everyday laptops. We especially want
+                to work with indie developers and smaller studios.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="services">
+    <h2>What We Test</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Gameplay Testing</h3>
+            <p>
+                Mechanics, controls, interactions and unexpected
+                gameplay behaviour.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Progression Testing</h3>
+            <p>
+                Missions, checkpoints, save systems and
+                progression-breaking bugs.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>UI / UX Testing</h3>
+            <p>
+                Menus, navigation, readability and confusing
+                player experiences.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Compatibility Testing</h3>
+            <p>
+                Device-specific issues, crashes and inconsistent behaviour.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="process">
+    <h2>Our Testing Process</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>01. RECEIVE</h3>
+            <p>
+                Understand the game and testing requirements.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>02. TEST</h3>
+            <p>
+                Explore mechanics, find bugs and reproduce issues.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>03. REPORT</h3>
+            <p>
+                Deliver clear, structured QA reports.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Have any queries?</h2>
+
+    <p>Feel free to contact us. We'd be happy to hear from you.</p>
+
+    <p class="email">monstertester369@gmail.com</p>
+
+    <a class="btn" href="mailto:monstertester369@gmail.com">
+        CONTACT MONSTER TESTER
+    </a>
+</section>
+
+<footer>
+    <span>MONSTER TESTER</span> · Independent Game QA<br>
+    monstertester369@gmail.com
+
+    <br>
+
+    <div class="coming">COMING SOON</div>
+</footer>
+
+</body>
+	</html>
